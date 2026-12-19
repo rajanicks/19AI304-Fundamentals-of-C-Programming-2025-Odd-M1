@@ -26,7 +26,27 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
-# Output:
+// Step 2: Include the standard input-output library
+#include <stdio.h>
+
+int main() {
+    // Step 3.1: Integer literal using %d
+    printf("Integer literal: %d, Size: %zu bytes\n", 10, sizeof(10));
+
+    // Step 3.2: Float literal using %f
+    printf("Float literal: %f, Size: %zu bytes\n", 3.14f, sizeof(3.14f));
+
+    // Step 3.3: Character literal using %c
+    printf("Character literal: %c, Size: %zu bytes\n", 'A', sizeof('A'));
+
+    // Step 3.4: String literal using %s
+    printf("String literal: %s, Size: %zu bytes\n", "Hello C", sizeof("Hello C"));
+
+    // Step 4: Stop
+    return 0;
+}
+# Output:<img width="380" height="121" alt="image" src="https://github.com/user-attachments/assets/4bd6d459-451f-465c-be8b-4a3cfd2b2e12" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +77,27 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+// Step 2: Include the standard input-output library
+#include <stdio.h>
+
+// Step 3: Define a macro constant PI with value 3.14159 using #define
+#define PI 3.14159
+
+// Step 4: Inside main()
+int main() {
+    // Step 4.1 & 4.2: Declare and initialize a constant integer variable DAYS
+    const int DAYS = 7;
+
+    // Step 5: Display the values of PI and DAYS
+    printf("Value of macro constant PI: %.5f\n", PI);
+    printf("Value of constant variable DAYS: %d\n", DAYS);
+
+    // Step 6: Stop
+    return 0;
+}
 # Output:
+<img width="340" height="62" alt="image" src="https://github.com/user-attachments/assets/e169ce40-c88e-4a46-b341-c33b198682e5" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +121,27 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+// Step 2: Include the standard input-output library
+#include <stdio.h>
+
+int main() {
+    // Declare and initialize variables of different data types
+    int num = 42;
+    float fnum = 3.14f;
+    double dnum = 3.14159265;
+    char ch = 'A';
+
+    // Display their values using printf()
+    printf("Integer value: %d\n", num);
+    printf("Float value: %.2f\n", fnum);
+    printf("Double value: %.8lf\n", dnum);
+    printf("Character value: %c\n", ch);
+
+    return 0;
+}
 # Output:
+<img width="237" height="107" alt="image" src="https://github.com/user-attachments/assets/bd400815-8cab-4b26-91d6-836f4284d4c2" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +180,41 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+// Step 2: Include the standard input-output library
+#include <stdio.h>
+
+int main() {
+    // Step 3: Declare two integer variables a and b
+    int a, b;
+
+    // Step 4: Prompt the user to enter two integers and read the input using scanf()
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    // Step 5: Perform arithmetic operations on a and b
+    printf("\n--- Arithmetic Operations ---\n");
+    printf("Sum (a + b): %d\n", a + b);
+    printf("Difference (a - b): %d\n", a - b);
+    printf("Product (a * b): %d\n", a * b);
+    printf("Quotient (a / b): %d\n", a / b);
+    printf("Remainder (a %% b): %d\n", a % b);
+
+    // Step 6: Perform bitwise operations on a and b
+    printf("\n--- Bitwise Operations ---\n");
+    printf("AND (a & b): %d\n", a & b);
+    printf("OR (a | b): %d\n", a | b);
+    printf("XOR (a ^ b): %d\n", a ^ b);
+    printf("Left Shift (a << 1): %d\n", a << 1);
+    printf("Right Shift (a >> 1): %d\n", a >> 1);
+    printf("NOT (~a): %d\n", ~a);
+    printf("NOT (~b): %d\n", ~b);
+
+    // Stop
+    return 0;
+}
 # Output:
+<img width="301" height="462" alt="image" src="https://github.com/user-attachments/assets/eace854b-c4be-4fca-9010-99387fd6d884" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +259,31 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+// Step 2: Include the standard input-output library
+#include <stdio.h>
+
+int main() {
+    // Step 3: Input a character ch from the user
+    char ch;
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+
+    // Steps 4, 5, 6 & 7: Classify ch using nested ternary operators
+    (ch >= '0' && ch <= '9')
+        ? printf("Digit\n")
+        : ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z'))
+            ? ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+                ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U')
+                ? printf("Vowel\n")
+                : printf("Consonant\n"))
+            : printf("Special Symbol\n");
+
+    // Step 8: Stop
+    return 0;
+}
 # Output:
+<img width="215" height="70" alt="image" src="https://github.com/user-attachments/assets/a43dadd2-828a-48ea-8428-4880c075c706" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
